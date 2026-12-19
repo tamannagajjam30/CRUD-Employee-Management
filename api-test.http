@@ -1,0 +1,29 @@
+### Add Employee
+POST http://localhost:5000/api/employees
+Content-Type: application/json
+
+{
+    "name": "Rahul Sharma",
+    "department": "IT",
+    "role": "Software Developer",
+    "salary": 35000,
+    "join_date": "2026-12-19"
+}
+
+### Get All Employees
+GET http://localhost:5000/api/employees
+
+### Update Employee
+PUT http://localhost:5000/api/employees/1
+Content-Type: application/json
+
+{
+    "name": "Rahul Sharma",
+    "department": "IT",
+    "role": "Senior Software Developer",
+    "salary": 45000,
+    "join_date": "2026-12-19"
+}
+
+### Delete Employee
+DELETE http://localhost:5000/api/employees/2
