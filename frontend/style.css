@@ -1,0 +1,212 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background-color: #02476e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.dashboard {
+    margin-bottom: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(2, 34, 128, 0.08);
+    max-width: 300px;
+}
+
+.card h3 {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #033a62;
+    font-size: 30px;
+}
+
+.form-section,
+.table-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.form-section h2,
+.table-section h2 {
+    margin-bottom: 20px;
+    color: #243b55;
+}
+
+#employeeForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+input {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 100%;
+}
+
+button {
+    padding: 11px 18px;
+    background-color: #243b55;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #365b80;
+}
+
+#cancelButton {
+    background-color: #777;
+}
+
+#searchInput {
+    margin-bottom: 20px;
+    max-width: 350px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th, td {
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #243b55;
+    color: white;
+}
+
+.edit-btn {
+    background-color: #16864b;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background-color: #d93636;
+}
+
+#statusMessage {
+    margin-bottom: 12px;
+    color: #243b55;
+}
+
+@media (max-width: 650px) {
+    #employeeForm {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
+
+/* Search and Sort Section */
+#searchInput,
+#sortSelect {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-right: 10px;
+    margin-bottom: 15px;
+}
+
+#sortSelect {
+    max-width: 250px;
+    background-color: white;
+}
+
+/* Button spacing */
+#submitButton,
+#cancelButton {
+    width: fit-content;
+    min-width: 140px;
+}
+
+/* Disabled button */
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Mobile responsive table and form */
+@media (max-width: 650px) {
+    .form-section,
+    .table-section {
+        padding: 15px;
+    }
+
+    #searchInput,
+    #sortSelect {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #employeeForm button {
+        width: 100%;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+}
