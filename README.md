@@ -54,12 +54,23 @@ CRUD-Employee-Management/
     database/
         employee.sql
 
+    screenshots/
+        add_employee.png
+        edit_or_delete_employee.png
+        employee_dashboard.png
+        employee_details.png
+        employee_mobileview.png
+        sort_employees.png
+        update-employee.png
+
     api-test.http
     .env
     .gitignore
     package.json
     package-lock.json
     README.md
+
+    
 
 # Setup and Run Instructions
 
@@ -90,9 +101,7 @@ CRUD-Employee-Management/
 | PUT | /api/employees/:id | Update an employee |
 | DELETE | /api/employees/:id | Delete an employee |
 
-# Screenshots
 
-Add screenshots of the application interface and its features here.
 
 # Author
  Tamanna Gajjam

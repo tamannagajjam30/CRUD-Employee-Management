@@ -88,14 +88,13 @@ function displayEmployees(employeeList) {
         const row = document.createElement('tr');
 
         const values = [
-            employee.id,
-            employee.name,
-            employee.department,
-            employee.role,
-            '₹' + Number(employee.salary).toLocaleString('en-IN'),
-            formatDate(employee.join_date)
-        ];
-
+    employeeList.indexOf(employee) + 1,
+    employee.name,
+    employee.department,
+    employee.role,
+    '₹' + Number(employee.salary).toLocaleString('en-IN'),
+    formatDate(employee.join_date)
+];
         values.forEach(value => {
             const cell = document.createElement('td');
             cell.textContent = value;
